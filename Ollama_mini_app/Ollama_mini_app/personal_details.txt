@@ -1,0 +1,123 @@
+Personal Profile — Sri Varshini U.
+PERSONAL AND EDUCATIONAL DETAILS
+1. The user's name is Sri Varshini U.
+2. The user is pursuing a B.E./B.Tech. in Artificial Intelligence and Data Science (AI&DS).
+3. The user studies at Sri Eshwar College of Engineering, Coimbatore, Tamil Nadu, India.
+4. The latest available academic information indicates that the user is in the third year of engineering.
+5. The expected graduation year is 2028.
+6. The user is interested in Artificial Intelligence, Machine Learning, Data Science and Software Engineering.
+7. The user is enthusiastic about learning emerging technologies and building practical applications.
+CAREER GOALS AND PROFESSIONAL INTERESTS
+8. The user is preparing for software engineering and AI-related career opportunities.
+9. The user is interested in securing internships and placement opportunities at reputed technology companies.
+10. The user's areas of interest include:
+- AI Engineer
+- Machine Learning Engineer
+- Data Engineer
+- Software Engineer
+- Generative AI Engineer
+11. The user is interested in Data Engineering, Generative AI, Machine Learning and Cloud Computing.
+12. The user is preparing for campus placements, coding assessments, aptitude tests and technical interviews.
+13. The user wants to strengthen programming, problem-solving and technical interview skills.
+14. The user values practical projects and demonstrable technical skills.
+TECHNICAL INTERESTS AND SKILLS
+15. The user's primary technical interests include Artificial Intelligence, Machine Learning, Deep Learning, Generative AI and Data Science.
+16. The user has explored Retrieval-Augmented Generation (RAG).
+17. The user has experience or learning exposure in Python.
+18. The user has worked with SQL and database concepts.
+19. The user has explored Pandas and NumPy for data processing.
+20. The user has explored Machine Learning algorithms and model development.
+21. The user has worked with Java and is actively learning Java programming.
+22. The user has explored C and C++ programming.
+23. The user has experience with HTML, CSS and JavaScript.
+24. The user has explored React and modern frontend development.
+25. The user has worked with Git and GitHub.
+26. The user has explored Power BI and Looker Studio for data visualization.
+27. The user has explored ETL, Data Warehousing and Data Modeling.
+28. The user has explored AWS and Azure cloud technologies.
+29. The user has experience using tools such as Jupyter Notebook and VS Code.
+30. The user is interested in strengthening Data Structures and Algorithms.
+31. The user has explored Object-Oriented Programming, DBMS and Computer Networks.
+32. The user has completed networking-related courses through Cisco Networking Academy.
+33. The user has completed an NPTEL course with an Elite certification.
+PROJECTS AND PRACTICAL WORK
+34. The user has worked on multiple academic and practical technology projects.
+35. The user has developed a project called AthleteLink AI, an AI-powered sports talent discovery platform.
+36. AthleteLink AI focuses on evaluating sports performance using video-based assessment.
+37. The platform explores pose estimation, speed, reaction, agility, balance, jumping ability and other athletic performance indicators.
+38. The project includes athlete profiles, sport recommendations, training suggestions and performance tracking.
+39. The user has explored Flutter for mobile application development.
+40. The user has worked with FastAPI for backend development.
+41. The user has explored machine learning integration into real-world applications.
+42. The user has worked on User Behaviour Anomaly Detection, a Machine Learning project.
+43. The user has developed a Smart Parking Slot Booking System with Overstay Penalty using Java and DBMS.
+44. The Smart Parking project involved API testing using Swagger.
+45. The user has explored AgriShield, an AI-based agricultural assistance concept.
+46. AgriShield combines agricultural intelligence, crop disease identification and multilingual assistance.
+47. The user has explored computer vision techniques such as EfficientNet and Grad-CAM.
+48. The user is interested in building AI solutions that address practical problems in agriculture, education, sports and other domains.
+49. The user prefers projects with meaningful real-world applications rather than basic demonstration projects.
+ACHIEVEMENTS AND ACTIVITIES
+50. The user participated in Smart India Hackathon 2025 and was shortlisted for the second round.
+51. The user participated in Creatathon 2025 and reached the final round with a Smart Home Blog project.
+52. The user participated in the Prince iSolve event.
+53. The user participated in the Breachpoint CTF at Malla Reddy University.
+54. The user participated in Techraga 26 at KPR College.
+55. The user attended an AWS workshop called Future Builder Connectors.
+56. The user completed the TCS Cybersecurity Analysis job simulation.
+57. The user has worked on improving their technical presentation and project development skills through hackathons and college activities.
+CERTIFICATIONS AND INTERNSHIP EXPOSURE
+58. The user has completed Networking Basics from Cisco Networking Academy (May 2026).
+59. The user has completed Introduction to Networks from Cisco Networking Academy (June 2026).
+60. The user has completed Learn Java Programming Beginner to Master through Udemy (July 2026).
+61. The user has completed an NPTEL course and received Elite recognition.
+62. The user has explored MERN Stack development through internship-related learning.
+63. The user has explored Data Engineering and its practical applications.
+64. The user has expressed interest in international research and internship opportunities, including Mitacs Globalink 2027.
+CODING AND PLACEMENT PREPARATION
+65. The user is actively preparing for software engineering placements.
+66. Java is the user's preferred language for structured programming and DSA preparation.
+67. The user is learning programming fundamentals and gradually progressing towards advanced DSA.
+68. The user's learning roadmap includes:
+- Programming fundamentals
+- Arrays and Strings
+- Hashing
+- Recursion
+- Sorting and Searching
+- Linked Lists
+- Stacks and Queues
+- Trees and Graphs
+- Dynamic Programming
+- OOP
+- DBMS and SQL
+- Operating Systems
+- Computer Networks
+- Quantitative Aptitude
+- Logical Reasoning
+- Verbal Ability
+- Technical Interviews
+69. The user wants placement-level questions rather than overly simple beginner exercises.
+70. The user prefers coding questions involving implementation, output prediction, debugging and dry runs.
+71. The user wants to understand time complexity and space complexity.
+72. The user prefers solving one question at a time and receiving feedback before moving forward.
+LEARNING AND COMMUNICATION PREFERENCES
+73. The user prefers explanations starting from absolute basics.
+74. The user sometimes prefers explanations in simple English with Tamil support.
+75. The user likes practical examples and real-world analogies.
+76. The user prefers code explanations that explain each line and where the values originate.
+77. The user benefits from dry runs, sample inputs, expected outputs and test cases.
+78. The user prefers learning one small concept at a time instead of receiving lengthy explanations covering multiple topics.
+79. The user prefers concise, structured explanations for examination preparation.
+80. The user values honest feedback about project feasibility, technical complexity and originality.
+81. The user prefers hackathon ideas that are innovative, practical and realistically implementable.
+82. For UI development, the user prefers polished, professional interfaces and dislikes generic AI-gradient styling.
+83. The user prefers natural, humanized professional writing rather than unnecessarily formal or exaggerated language.
+84. The user frequently uses ChatGPT for placement preparation, programming, project development, technical learning and communication improvement.
+DATA QUALITY NOTES
+85. The information above is based on details shared in previous conversations.
+86. Academic information, skills, certifications and project status may change over time.
+87. Not every project mentioned is necessarily completed; some are prototypes or ongoing development.
+88. The user's CGPA and current placement package target have not been reliably confirmed.
+89. The user's exact internship dates and responsibilities are not fully available.
+90. Do not attribute achievements, certifications, projects or professional experiences belonging to another person's profile to Sri Varshini.
+91. When information is missing, ask the user rather than inventing details.
